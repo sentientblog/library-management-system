@@ -76,6 +76,7 @@ export const UserScalarFieldEnum = {
   id: 'id',
   name: 'name',
   email: 'email',
+  password: 'password',
   role: 'role'
 } as const
 
@@ -95,6 +96,7 @@ export const BookScalarFieldEnum = {
   title: 'title',
   author: 'author',
   isbn: 'isbn',
+  totalCopies: 'totalCopies',
   genreId: 'genreId',
   createdAt: 'createdAt'
 } as const

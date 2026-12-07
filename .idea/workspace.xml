@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="aa323f13-5c04-4ea9-a12e-b298213cb675" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/api/dist/app.module.js" beforeDir="false" afterPath="$PROJECT_DIR$/api/dist/app.module.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api/dist/app.module.js.map" beforeDir="false" afterPath="$PROJECT_DIR$/api/dist/app.module.js.map" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api/dist/generated/prisma/internal/class.js" beforeDir="false" afterPath="$PROJECT_DIR$/api/dist/generated/prisma/internal/class.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api/dist/generated/prisma/internal/class.js.map" beforeDir="false" afterPath="$PROJECT_DIR$/api/dist/generated/prisma/internal/class.js.map" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api/dist/generated/prisma/internal/prismaNamespace.d.ts" beforeDir="false" afterPath="$PROJECT_DIR$/api/dist/generated/prisma/internal/prismaNamespace.d.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api/dist/generated/prisma/internal/prismaNamespace.js" beforeDir="false" afterPath="$PROJECT_DIR$/api/dist/generated/prisma/internal/prismaNamespace.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api/dist/generated/prisma/internal/prismaNamespace.js.map" beforeDir="false" afterPath="$PROJECT_DIR$/api/dist/generated/prisma/internal/prismaNamespace.js.map" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api/dist/generated/prisma/internal/prismaNamespaceBrowser.d.ts" beforeDir="false" afterPath="$PROJECT_DIR$/api/dist/generated/prisma/internal/prismaNamespaceBrowser.d.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api/dist/generated/prisma/internal/prismaNamespaceBrowser.js" beforeDir="false" afterPath="$PROJECT_DIR$/api/dist/generated/prisma/internal/prismaNamespaceBrowser.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api/dist/generated/prisma/internal/prismaNamespaceBrowser.js.map" beforeDir="false" afterPath="$PROJECT_DIR$/api/dist/generated/prisma/internal/prismaNamespaceBrowser.js.map" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api/dist/generated/prisma/models/Book.d.ts" beforeDir="false" afterPath="$PROJECT_DIR$/api/dist/generated/prisma/models/Book.d.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api/dist/generated/prisma/models/User.d.ts" beforeDir="false" afterPath="$PROJECT_DIR$/api/dist/generated/prisma/models/User.d.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api/dist/prisma/prisma.module.js" beforeDir="false" afterPath="$PROJECT_DIR$/api/dist/prisma/prisma.module.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api/dist/prisma/prisma.module.js.map" beforeDir="false" afterPath="$PROJECT_DIR$/api/dist/prisma/prisma.module.js.map" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/api/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/api/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api/prisma/schema.prisma" beforeDir="false" afterPath="$PROJECT_DIR$/api/prisma/schema.prisma" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api/src/app.module.ts" beforeDir="false" afterPath="$PROJECT_DIR$/api/src/app.module.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api/src/generated/prisma/internal/class.ts" beforeDir="false" afterPath="$PROJECT_DIR$/api/src/generated/prisma/internal/class.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api/src/generated/prisma/internal/prismaNamespace.ts" beforeDir="false" afterPath="$PROJECT_DIR$/api/src/generated/prisma/internal/prismaNamespace.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api/src/generated/prisma/internal/prismaNamespaceBrowser.ts" beforeDir="false" afterPath="$PROJECT_DIR$/api/src/generated/prisma/internal/prismaNamespaceBrowser.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api/src/generated/prisma/models/Book.ts" beforeDir="false" afterPath="$PROJECT_DIR$/api/src/generated/prisma/models/Book.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api/src/generated/prisma/models/User.ts" beforeDir="false" afterPath="$PROJECT_DIR$/api/src/generated/prisma/models/User.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api/src/prisma/prisma.module.ts" beforeDir="false" afterPath="$PROJECT_DIR$/api/src/prisma/prisma.module.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api/tsconfig.build.tsbuildinfo" beforeDir="false" afterPath="$PROJECT_DIR$/api/tsconfig.build.tsbuildinfo" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "customColor": "",
+  "associatedIndex": 3
+}]]></component>
+  <component name="ProjectId" id="3N6uZicyRxzNEgMHP2sXYE9bhv5" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="aa323f13-5c04-4ea9-a12e-b298213cb675" name="Changes" comment="" />
+      <created>1796579900114</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796579900114</updated>
+    </task>
+    <servers />
+  </component>
+</project>
