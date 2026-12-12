@@ -15,7 +15,7 @@ export class GenresService {
 
   async findAll() {
     return this.prisma.genre.findMany({
-      include: { books: true },
+      orderBy: { name: 'asc' },
     });
   }
 

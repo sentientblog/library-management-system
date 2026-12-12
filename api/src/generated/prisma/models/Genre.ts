@@ -287,9 +287,9 @@ export type GenreSumOrderByAggregateInput = {
   id?: Prisma.SortOrder
 }
 
-export type GenreScalarRelationFilter = {
-  is?: Prisma.GenreWhereInput
-  isNot?: Prisma.GenreWhereInput
+export type GenreNullableScalarRelationFilter = {
+  is?: Prisma.GenreWhereInput | null
+  isNot?: Prisma.GenreWhereInput | null
 }
 
 export type GenreCreateNestedOneWithoutBooksInput = {
@@ -298,10 +298,12 @@ export type GenreCreateNestedOneWithoutBooksInput = {
   connect?: Prisma.GenreWhereUniqueInput
 }
 
-export type GenreUpdateOneRequiredWithoutBooksNestedInput = {
+export type GenreUpdateOneWithoutBooksNestedInput = {
   create?: Prisma.XOR<Prisma.GenreCreateWithoutBooksInput, Prisma.GenreUncheckedCreateWithoutBooksInput>
   connectOrCreate?: Prisma.GenreCreateOrConnectWithoutBooksInput
   upsert?: Prisma.GenreUpsertWithoutBooksInput
+  disconnect?: Prisma.GenreWhereInput | boolean
+  delete?: Prisma.GenreWhereInput | boolean
   connect?: Prisma.GenreWhereUniqueInput
   update?: Prisma.XOR<Prisma.XOR<Prisma.GenreUpdateToOneWithWhereWithoutBooksInput, Prisma.GenreUpdateWithoutBooksInput>, Prisma.GenreUncheckedUpdateWithoutBooksInput>
 }

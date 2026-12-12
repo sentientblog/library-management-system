@@ -53,7 +53,9 @@ export const AnyNull = runtime.AnyNull
 export const ModelName = {
   User: 'User',
   Genre: 'Genre',
-  Book: 'Book'
+  Book: 'Book',
+  Member: 'Member',
+  Loan: 'Loan'
 } as const
 
 export type ModelName = (typeof ModelName)[keyof typeof ModelName]
@@ -97,11 +99,34 @@ export const BookScalarFieldEnum = {
   author: 'author',
   isbn: 'isbn',
   totalCopies: 'totalCopies',
+  publishedYear: 'publishedYear',
   genreId: 'genreId',
   createdAt: 'createdAt'
 } as const
 
 export type BookScalarFieldEnum = (typeof BookScalarFieldEnum)[keyof typeof BookScalarFieldEnum]
+
+
+export const MemberScalarFieldEnum = {
+  id: 'id',
+  fullName: 'fullName',
+  email: 'email',
+  joinedAt: 'joinedAt'
+} as const
+
+export type MemberScalarFieldEnum = (typeof MemberScalarFieldEnum)[keyof typeof MemberScalarFieldEnum]
+
+
+export const LoanScalarFieldEnum = {
+  id: 'id',
+  memberId: 'memberId',
+  bookId: 'bookId',
+  borrowedAt: 'borrowedAt',
+  dueDate: 'dueDate',
+  returnedAt: 'returnedAt'
+} as const
+
+export type LoanScalarFieldEnum = (typeof LoanScalarFieldEnum)[keyof typeof LoanScalarFieldEnum]
 
 
 export const SortOrder = {
@@ -118,4 +143,12 @@ export const QueryMode = {
 } as const
 
 export type QueryMode = (typeof QueryMode)[keyof typeof QueryMode]
+
+
+export const NullsOrder = {
+  first: 'first',
+  last: 'last'
+} as const
+
+export type NullsOrder = (typeof NullsOrder)[keyof typeof NullsOrder]
 

@@ -56,3 +56,13 @@ export type Genre = Prisma.GenreModel
  * 
  */
 export type Book = Prisma.BookModel
+/**
+ * Model Member
+ * 
+ */
+export type Member = Prisma.MemberModel
+/**
+ * Model Loan
+ * 
+ */
+export type Loan = Prisma.LoanModel
