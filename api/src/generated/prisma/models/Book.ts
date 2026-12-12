@@ -252,6 +252,7 @@ export type BookWhereInput = {
   publishedYear?: Prisma.IntNullableFilter<"Book"> | number | null
   genreId?: Prisma.IntNullableFilter<"Book"> | number | null
   createdAt?: Prisma.DateTimeFilter<"Book"> | Date | string
+  borrowRequests?: Prisma.BorrowRequestListRelationFilter
   genre?: Prisma.XOR<Prisma.GenreNullableScalarRelationFilter, Prisma.GenreWhereInput> | null
   loans?: Prisma.LoanListRelationFilter
 }
@@ -265,6 +266,7 @@ export type BookOrderByWithRelationInput = {
   publishedYear?: Prisma.SortOrderInput | Prisma.SortOrder
   genreId?: Prisma.SortOrderInput | Prisma.SortOrder
   createdAt?: Prisma.SortOrder
+  borrowRequests?: Prisma.BorrowRequestOrderByRelationAggregateInput
   genre?: Prisma.GenreOrderByWithRelationInput
   loans?: Prisma.LoanOrderByRelationAggregateInput
 }
@@ -281,6 +283,7 @@ export type BookWhereUniqueInput = Prisma.AtLeast<{
   publishedYear?: Prisma.IntNullableFilter<"Book"> | number | null
   genreId?: Prisma.IntNullableFilter<"Book"> | number | null
   createdAt?: Prisma.DateTimeFilter<"Book"> | Date | string
+  borrowRequests?: Prisma.BorrowRequestListRelationFilter
   genre?: Prisma.XOR<Prisma.GenreNullableScalarRelationFilter, Prisma.GenreWhereInput> | null
   loans?: Prisma.LoanListRelationFilter
 }, "id" | "isbn">
@@ -322,6 +325,7 @@ export type BookCreateInput = {
   totalCopies?: number
   publishedYear?: number | null
   createdAt?: Date | string
+  borrowRequests?: Prisma.BorrowRequestCreateNestedManyWithoutBookInput
   genre?: Prisma.GenreCreateNestedOneWithoutBooksInput
   loans?: Prisma.LoanCreateNestedManyWithoutBookInput
 }
@@ -335,6 +339,7 @@ export type BookUncheckedCreateInput = {
   publishedYear?: number | null
   genreId?: number | null
   createdAt?: Date | string
+  borrowRequests?: Prisma.BorrowRequestUncheckedCreateNestedManyWithoutBookInput
   loans?: Prisma.LoanUncheckedCreateNestedManyWithoutBookInput
 }
 
@@ -345,6 +350,7 @@ export type BookUpdateInput = {
   totalCopies?: Prisma.IntFieldUpdateOperationsInput | number
   publishedYear?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  borrowRequests?: Prisma.BorrowRequestUpdateManyWithoutBookNestedInput
   genre?: Prisma.GenreUpdateOneWithoutBooksNestedInput
   loans?: Prisma.LoanUpdateManyWithoutBookNestedInput
 }
@@ -358,6 +364,7 @@ export type BookUncheckedUpdateInput = {
   publishedYear?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
   genreId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  borrowRequests?: Prisma.BorrowRequestUncheckedUpdateManyWithoutBookNestedInput
   loans?: Prisma.LoanUncheckedUpdateManyWithoutBookNestedInput
 }
 
@@ -526,6 +533,20 @@ export type BookUpdateOneRequiredWithoutLoansNestedInput = {
   update?: Prisma.XOR<Prisma.XOR<Prisma.BookUpdateToOneWithWhereWithoutLoansInput, Prisma.BookUpdateWithoutLoansInput>, Prisma.BookUncheckedUpdateWithoutLoansInput>
 }
 
+export type BookCreateNestedOneWithoutBorrowRequestsInput = {
+  create?: Prisma.XOR<Prisma.BookCreateWithoutBorrowRequestsInput, Prisma.BookUncheckedCreateWithoutBorrowRequestsInput>
+  connectOrCreate?: Prisma.BookCreateOrConnectWithoutBorrowRequestsInput
+  connect?: Prisma.BookWhereUniqueInput
+}
+
+export type BookUpdateOneRequiredWithoutBorrowRequestsNestedInput = {
+  create?: Prisma.XOR<Prisma.BookCreateWithoutBorrowRequestsInput, Prisma.BookUncheckedCreateWithoutBorrowRequestsInput>
+  connectOrCreate?: Prisma.BookCreateOrConnectWithoutBorrowRequestsInput
+  upsert?: Prisma.BookUpsertWithoutBorrowRequestsInput
+  connect?: Prisma.BookWhereUniqueInput
+  update?: Prisma.XOR<Prisma.XOR<Prisma.BookUpdateToOneWithWhereWithoutBorrowRequestsInput, Prisma.BookUpdateWithoutBorrowRequestsInput>, Prisma.BookUncheckedUpdateWithoutBorrowRequestsInput>
+}
+
 export type BookCreateWithoutGenreInput = {
   title: string
   author: string
@@ -533,6 +554,7 @@ export type BookCreateWithoutGenreInput = {
   totalCopies?: number
   publishedYear?: number | null
   createdAt?: Date | string
+  borrowRequests?: Prisma.BorrowRequestCreateNestedManyWithoutBookInput
   loans?: Prisma.LoanCreateNestedManyWithoutBookInput
 }
 
@@ -544,6 +566,7 @@ export type BookUncheckedCreateWithoutGenreInput = {
   totalCopies?: number
   publishedYear?: number | null
   createdAt?: Date | string
+  borrowRequests?: Prisma.BorrowRequestUncheckedCreateNestedManyWithoutBookInput
   loans?: Prisma.LoanUncheckedCreateNestedManyWithoutBookInput
 }
 
@@ -594,6 +617,7 @@ export type BookCreateWithoutLoansInput = {
   totalCopies?: number
   publishedYear?: number | null
   createdAt?: Date | string
+  borrowRequests?: Prisma.BorrowRequestCreateNestedManyWithoutBookInput
   genre?: Prisma.GenreCreateNestedOneWithoutBooksInput
 }
 
@@ -606,6 +630,7 @@ export type BookUncheckedCreateWithoutLoansInput = {
   publishedYear?: number | null
   genreId?: number | null
   createdAt?: Date | string
+  borrowRequests?: Prisma.BorrowRequestUncheckedCreateNestedManyWithoutBookInput
 }
 
 export type BookCreateOrConnectWithoutLoansInput = {
@@ -631,6 +656,7 @@ export type BookUpdateWithoutLoansInput = {
   totalCopies?: Prisma.IntFieldUpdateOperationsInput | number
   publishedYear?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  borrowRequests?: Prisma.BorrowRequestUpdateManyWithoutBookNestedInput
   genre?: Prisma.GenreUpdateOneWithoutBooksNestedInput
 }
 
@@ -643,6 +669,69 @@ export type BookUncheckedUpdateWithoutLoansInput = {
   publishedYear?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
   genreId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  borrowRequests?: Prisma.BorrowRequestUncheckedUpdateManyWithoutBookNestedInput
+}
+
+export type BookCreateWithoutBorrowRequestsInput = {
+  title: string
+  author: string
+  isbn?: string | null
+  totalCopies?: number
+  publishedYear?: number | null
+  createdAt?: Date | string
+  genre?: Prisma.GenreCreateNestedOneWithoutBooksInput
+  loans?: Prisma.LoanCreateNestedManyWithoutBookInput
+}
+
+export type BookUncheckedCreateWithoutBorrowRequestsInput = {
+  id?: number
+  title: string
+  author: string
+  isbn?: string | null
+  totalCopies?: number
+  publishedYear?: number | null
+  genreId?: number | null
+  createdAt?: Date | string
+  loans?: Prisma.LoanUncheckedCreateNestedManyWithoutBookInput
+}
+
+export type BookCreateOrConnectWithoutBorrowRequestsInput = {
+  where: Prisma.BookWhereUniqueInput
+  create: Prisma.XOR<Prisma.BookCreateWithoutBorrowRequestsInput, Prisma.BookUncheckedCreateWithoutBorrowRequestsInput>
+}
+
+export type BookUpsertWithoutBorrowRequestsInput = {
+  update: Prisma.XOR<Prisma.BookUpdateWithoutBorrowRequestsInput, Prisma.BookUncheckedUpdateWithoutBorrowRequestsInput>
+  create: Prisma.XOR<Prisma.BookCreateWithoutBorrowRequestsInput, Prisma.BookUncheckedCreateWithoutBorrowRequestsInput>
+  where?: Prisma.BookWhereInput
+}
+
+export type BookUpdateToOneWithWhereWithoutBorrowRequestsInput = {
+  where?: Prisma.BookWhereInput
+  data: Prisma.XOR<Prisma.BookUpdateWithoutBorrowRequestsInput, Prisma.BookUncheckedUpdateWithoutBorrowRequestsInput>
+}
+
+export type BookUpdateWithoutBorrowRequestsInput = {
+  title?: Prisma.StringFieldUpdateOperationsInput | string
+  author?: Prisma.StringFieldUpdateOperationsInput | string
+  isbn?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  totalCopies?: Prisma.IntFieldUpdateOperationsInput | number
+  publishedYear?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  genre?: Prisma.GenreUpdateOneWithoutBooksNestedInput
+  loans?: Prisma.LoanUpdateManyWithoutBookNestedInput
+}
+
+export type BookUncheckedUpdateWithoutBorrowRequestsInput = {
+  id?: Prisma.IntFieldUpdateOperationsInput | number
+  title?: Prisma.StringFieldUpdateOperationsInput | string
+  author?: Prisma.StringFieldUpdateOperationsInput | string
+  isbn?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  totalCopies?: Prisma.IntFieldUpdateOperationsInput | number
+  publishedYear?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  genreId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  loans?: Prisma.LoanUncheckedUpdateManyWithoutBookNestedInput
 }
 
 export type BookCreateManyGenreInput = {
@@ -662,6 +751,7 @@ export type BookUpdateWithoutGenreInput = {
   totalCopies?: Prisma.IntFieldUpdateOperationsInput | number
   publishedYear?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  borrowRequests?: Prisma.BorrowRequestUpdateManyWithoutBookNestedInput
   loans?: Prisma.LoanUpdateManyWithoutBookNestedInput
 }
 
@@ -673,6 +763,7 @@ export type BookUncheckedUpdateWithoutGenreInput = {
   totalCopies?: Prisma.IntFieldUpdateOperationsInput | number
   publishedYear?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  borrowRequests?: Prisma.BorrowRequestUncheckedUpdateManyWithoutBookNestedInput
   loans?: Prisma.LoanUncheckedUpdateManyWithoutBookNestedInput
 }
 
@@ -692,10 +783,12 @@ export type BookUncheckedUpdateManyWithoutGenreInput = {
  */
 
 export type BookCountOutputType = {
+  borrowRequests: number
   loans: number
 }
 
 export type BookCountOutputTypeSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  borrowRequests?: boolean | BookCountOutputTypeCountBorrowRequestsArgs
   loans?: boolean | BookCountOutputTypeCountLoansArgs
 }
 
@@ -707,6 +800,13 @@ export type BookCountOutputTypeDefaultArgs<ExtArgs extends runtime.Types.Extensi
    * Select specific fields to fetch from the BookCountOutputType
    */
   select?: Prisma.BookCountOutputTypeSelect<ExtArgs> | null
+}
+
+/**
+ * BookCountOutputType without action
+ */
+export type BookCountOutputTypeCountBorrowRequestsArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  where?: Prisma.BorrowRequestWhereInput
 }
 
 /**
@@ -726,6 +826,7 @@ export type BookSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs = r
   publishedYear?: boolean
   genreId?: boolean
   createdAt?: boolean
+  borrowRequests?: boolean | Prisma.Book$borrowRequestsArgs<ExtArgs>
   genre?: boolean | Prisma.Book$genreArgs<ExtArgs>
   loans?: boolean | Prisma.Book$loansArgs<ExtArgs>
   _count?: boolean | Prisma.BookCountOutputTypeDefaultArgs<ExtArgs>
@@ -768,6 +869,7 @@ export type BookSelectScalar = {
 
 export type BookOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "title" | "author" | "isbn" | "totalCopies" | "publishedYear" | "genreId" | "createdAt", ExtArgs["result"]["book"]>
 export type BookInclude<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  borrowRequests?: boolean | Prisma.Book$borrowRequestsArgs<ExtArgs>
   genre?: boolean | Prisma.Book$genreArgs<ExtArgs>
   loans?: boolean | Prisma.Book$loansArgs<ExtArgs>
   _count?: boolean | Prisma.BookCountOutputTypeDefaultArgs<ExtArgs>
@@ -782,6 +884,7 @@ export type BookIncludeUpdateManyAndReturn<ExtArgs extends runtime.Types.Extensi
 export type $BookPayload<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   name: "Book"
   objects: {
+    borrowRequests: Prisma.$BorrowRequestPayload<ExtArgs>[]
     genre: Prisma.$GenrePayload<ExtArgs> | null
     loans: Prisma.$LoanPayload<ExtArgs>[]
   }
@@ -1188,6 +1291,7 @@ readonly fields: BookFieldRefs;
  */
 export interface Prisma__BookClient<T, Null = never, ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs, GlobalOmitOptions = {}> extends Prisma.PrismaPromise<T> {
   readonly [Symbol.toStringTag]: "PrismaPromise"
+  borrowRequests<T extends Prisma.Book$borrowRequestsArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.Book$borrowRequestsArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$BorrowRequestPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
   genre<T extends Prisma.Book$genreArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.Book$genreArgs<ExtArgs>>): Prisma.Prisma__GenreClient<runtime.Types.Result.GetResult<Prisma.$GenrePayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | null, null, ExtArgs, GlobalOmitOptions>
   loans<T extends Prisma.Book$loansArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.Book$loansArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$LoanPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
   /**
@@ -1625,6 +1729,30 @@ export type BookDeleteManyArgs<ExtArgs extends runtime.Types.Extensions.Internal
    * Limit how many Books to delete.
    */
   limit?: number
+}
+
+/**
+ * Book.borrowRequests
+ */
+export type Book$borrowRequestsArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the BorrowRequest
+   */
+  select?: Prisma.BorrowRequestSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the BorrowRequest
+   */
+  omit?: Prisma.BorrowRequestOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.BorrowRequestInclude<ExtArgs> | null
+  where?: Prisma.BorrowRequestWhereInput
+  orderBy?: Prisma.BorrowRequestOrderByWithRelationInput | Prisma.BorrowRequestOrderByWithRelationInput[]
+  cursor?: Prisma.BorrowRequestWhereUniqueInput
+  take?: number
+  skip?: number
+  distinct?: Prisma.BorrowRequestScalarFieldEnum | Prisma.BorrowRequestScalarFieldEnum[]
 }
 
 /**

@@ -42,3 +42,18 @@ export type Member = Prisma.MemberModel
  * 
  */
 export type Loan = Prisma.LoanModel
+/**
+ * Model BorrowRequest
+ * 
+ */
+export type BorrowRequest = Prisma.BorrowRequestModel
+/**
+ * Model Space
+ * 
+ */
+export type Space = Prisma.SpaceModel
+/**
+ * Model Booking
+ * 
+ */
+export type Booking = Prisma.BookingModel
